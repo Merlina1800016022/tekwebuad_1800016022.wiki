@@ -1,5 +1,7 @@
 Membuat halaman baru pada Angular
+
 1. Membuat tampilan halaman
+
 ![utama](https://user-images.githubusercontent.com/62318698/77984442-bf6bd000-733b-11ea-94a4-7649ab1c170c.PNG)
 
 2. Membuat folder pages yang didalam folder app yang berisi home student teacher
