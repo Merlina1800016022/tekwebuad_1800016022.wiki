@@ -15,3 +15,8 @@ Membuat halaman baru pada Angular
 
 6. Ng serve. Buka browser ketik localhost:4200
 ![ngserve](https://user-images.githubusercontent.com/62318698/77984577-212c3a00-733c-11ea-9976-a293046636d7.PNG)
+
+
+Hasil Akhir
+
+![hasil](https://user-images.githubusercontent.com/62318698/77984838-ee367600-733c-11ea-9365-94620581e968.PNG)
